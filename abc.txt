@@ -1,0 +1,2 @@
+hello, i am doing file operations 
+i am writing to a file
